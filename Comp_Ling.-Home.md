@@ -1,4 +1,4 @@
-Hi, welcome to my comp_ling wiki! This repository exists to supply useful, actionable informational for anyone looking to pursue a degree and/or career in:
+Hi! Use this wiki in concert with the [**comp_ling**] repository if you're interested in a degree and/or career in:
 
 1. Computational Linguistics
 2. Applied Linguistics
@@ -7,9 +7,10 @@ Hi, welcome to my comp_ling wiki! This repository exists to supply useful, actio
 5. Data Visualization
 6. Applied Informatics 
 
-The launch of this repository serves as a sort of prelude to the launch of lexicoding.com, and poetic.ly — two websites slated to launch this summer. 
+The launch of this repository serves as a sort of prelude to the launch of **lexicoding.com**, and **poetic.ly** — two websites slated to launch this summer. 
 
-****Lexicoding.com*f** focuses on digital humanities, and will feature:
+***Lexicoding.com*** focuses on digital humanities, and will feature:
+
 * Weekly interviews with industry insiders.
 * Articles, research, and analysis. 
 * Resources tailored to individuals pursuing any of the aforementioned subjects.   
